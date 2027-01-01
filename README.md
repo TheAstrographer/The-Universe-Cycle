@@ -11,6 +11,6 @@ The-Universe-Cycle is doing the same thing for matter:
 - Arranges them into a single ordered sequence / closed loop
 - Claims that this loop is the generative story of how ordered (crystalline) and disordered (amorphous) matter arise and stabilize each other
 
-So the Python files are essentially just *illustrating the stages of the cycle* and encoding the classic equations that sit at each stage — the same way a textbook diagram of the water cycle might include the Clausius–Clapeyron equation next to the “evaporation” arrow without actually simulating a cloud.
+The Python files are essentially *illustrating the stages of the cycle* and encoding the classic equations that sit at each stage — the same way a textbook diagram of the water cycle might include the Clausius–Clapeyron equation next to the “evaporation” arrow without actually simulating a cloud.
 
 It’s a pedagogical / conceptual organizing framework, not a numerical laboratory. The ambition is unification-through-terminology.
