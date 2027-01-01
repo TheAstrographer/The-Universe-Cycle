@@ -34,6 +34,8 @@ Output = a proveable cycle (self-consistent loop whose terminal stage recovers t
 
 That is the full scope. The value lies in the composition itself and in the fact that the resulting cycle can be exhibited and verified as closed.
 
+Evaluating the work against unlisted criteria is therefore irrelevant to the claim as published.
+
 The-Universe-Cycle is doing the same thing at the level of matter:
 The individual definitions and equations are classical.
 The novelty lies in the deliberate resequencing and closure into a single proveable cycle.
