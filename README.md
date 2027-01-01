@@ -18,7 +18,8 @@ It’s a pedagogical / conceptual organizing framework, not a numerical laborato
 Once the standard ingredients are factored into this ordered sequence and allowed to close on themselves, the dual outcomes (crystalline order versus amorphous disorder, Bloch-wave saturation versus diffuson/localized saturation) necessarily re-emerge. The cycle is therefore self-validating: the reappearance of the starting duality at the end constitutes the demonstration that the hierarchy is generative.
 In other words, the predictive power is supposed to reside in the re-sequencing and closure, not in an additional calculational layer on top of it.
 
-What this kind of claim actually does
+What this kind of claim actually does:
+
 Explanatory / generative account: It supplies a continuous causal narrative that takes abstract topological connectivity and returns the two observed macroscopic realizations of condensed matter. That is useful as an organizing principle.
 
 Self-consistency test: If the chain did not recover ordered periodicity and amorphicity as dual attractors, the proposed ordering of stages would be falsified. The fact that it does recover them is treated as internal confirmation.
