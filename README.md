@@ -27,8 +27,11 @@ Self-consistency test: If the chain did not recover ordered periodicity and amor
 Re-emergence as the key signature: The loop is not merely linear; bosonic saturation is allowed to feed back into topology/phase structure. That feedback is what makes the structure a cycle rather than a one-way ladder, and the reappearance of the original duality is the observable consequence of that feedback.
 
 Inputs = classical, already-known definitions and relations
+
 Operation = deliberate resequencing + closure
+
 Output = a proveable cycle (self-consistent loop whose terminal stage recovers the initial duality)
+
 That is the full scope. The value lies in the composition itself and in the fact that the resulting cycle can be exhibited and verified as closed.
 
 The-Universe-Cycle is doing the same thing at the level of matter:
