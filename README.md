@@ -1,2 +1,2 @@
 # The-Universe-Cycle
-10 Terminologies Define The Universe
+An educational tool defining micro-macro cosmological reproduceability
