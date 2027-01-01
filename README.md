@@ -15,7 +15,7 @@ The Python files are essentially *illustrating the stages of the cycle* and enco
 
 It’s a pedagogical / conceptual organizing framework, not a numerical laboratory. The ambition is unification-through-terminology.
 
-Once the standard ingredients are forced into this ordered sequence and allowed to close on themselves, the dual outcomes (crystalline order versus amorphous disorder, Bloch-wave saturation versus diffuson/localized saturation) necessarily re-emerge. The cycle is therefore self-validating: the reappearance of the starting duality at the end constitutes the demonstration that the hierarchy is generative.
+Once the standard ingredients are factored into this ordered sequence and allowed to close on themselves, the dual outcomes (crystalline order versus amorphous disorder, Bloch-wave saturation versus diffuson/localized saturation) necessarily re-emerge. The cycle is therefore self-validating: the reappearance of the starting duality at the end constitutes the demonstration that the hierarchy is generative.
 In other words, the predictive power is supposed to reside in the re-sequencing and closure, not in an additional calculational layer on top of it.
 
 What this kind of claim actually does
