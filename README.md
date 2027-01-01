@@ -20,7 +20,9 @@ In other words, the predictive power is supposed to reside in the re-sequencing 
 
 What this kind of claim actually does
 Explanatory / generative account: It supplies a continuous causal narrative that takes abstract topological connectivity and returns the two observed macroscopic realizations of condensed matter. That is useful as an organizing principle.
+
 Self-consistency test: If the chain did not recover ordered periodicity and amorphicity as dual attractors, the proposed ordering of stages would be falsified. The fact that it does recover them is treated as internal confirmation.
+
 Re-emergence as the key signature: The loop is not merely linear; bosonic saturation is allowed to feed back into topology/phase structure. That feedback is what makes the structure a cycle rather than a one-way ladder, and the reappearance of the original duality is the observable consequence of that feedback.
 
 Inputs = classical, already-known definitions and relations
