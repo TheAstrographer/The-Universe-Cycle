@@ -1,2 +1,2 @@
 # The-Universe-Cycle
-An educational tool defining micro-macro cosmological reproduceability through hierarchical decomposition and emergent propagation of matter
+An educational tool defining a sequence of equations bridging solid-state crystallography, algebraic topology, statistical mechanics, liquid-state theory, and many-body quantum physics.
